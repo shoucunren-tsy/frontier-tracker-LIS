@@ -1,0 +1,166 @@
+# Patent & Bibliometrics Research Profile
+
+- **Profile name:** patent-biblio-scientometrics
+- **Weekly reading capacity:** 5 papers
+- **Preferred summary language:** Chinese
+
+## Core keywords
+# ── AI 使用行为 ──
+- AI adoption
+- AI usage behavior
+- AI user behavior
+- human-AI collaboration
+- human-AI interaction
+- human-AI teaming
+- human-robot interaction
+- AI literacy
+- AI trust
+- AI acceptance
+- AI self-efficacy
+- ChatGPT usage
+- ChatGPT adoption
+- LLM usage
+- large language model adoption
+- generative AI usage
+- generative AI adoption
+- conversational AI usage
+- AI-assisted research
+- AI-assisted writing
+- AI-assisted coding
+- AI-assisted work
+- algorithmic management
+- algorithmic decision-making
+- intelligent assistant usage
+- AI companion
+# ── 技术挖掘/文献计量/专利 ──
+
+- technology opportunity
+- technological opportunity
+- tech mining
+- technology mining
+- disruptive technology
+- key technology
+- core technology
+- critical technology
+- bottleneck technology
+- frontier technology
+- technology frontier
+- research frontier
+- competitive landscape
+- technology competition
+- competitive technical intelligence
+- technology surveillance
+- patent analysis
+- patent citation
+- patent mining
+- patent landscape
+- patentometrics
+- bibliometric
+- scientometric
+- informetric
+- technology forecasting
+- scientific forecasting
+- science prediction
+- technology evaluation
+- technology convergence
+- technology fusion
+- innovation measurement
+- science of science
+- science-technology linkage
+- emerging technology
+- technology trajectory
+- SAO semantic
+- subject-action-object
+- complex network
+- knowledge combination
+- technology identification
+
+## Proxy keywords
+- knowledge graph
+- citation network
+- co-word network
+- collaboration network
+- social network analysis
+- network analysis
+- patent network
+- knowledge network
+- topic modeling
+- BERTopic
+- structural topic model
+- link prediction
+- natural language processing
+- NLP scholarly
+- machine learning patent
+- machine learning scholarly
+- deep learning patent
+- text mining patent
+- text mining scholarly
+- data mining scholarly
+- R&D evaluation
+- technology policy
+- innovation system
+- national innovation system
+- team science
+- scientific careers
+- altmetrics
+- research funding
+- interdisciplinary research
+- scientific collaboration
+- network science scholarly
+- computational social science
+- patent valuation
+- inventor mobility
+- innovation diffusion
+- knowledge spillover
+- technology transfer
+- intellectual property strategy
+# ── AI 使用行为（方法/框架层） ──
+- technology acceptance model
+- TAM
+- UTAUT
+- unified theory of acceptance
+- AI readiness
+- AI anxiety
+- AI resistance
+- human-computer interaction
+- user experience AI
+- AI explainability
+- AI transparency
+- algorithm aversion
+- algorithm appreciation
+- trust in AI
+- trust in algorithm
+- digital literacy AI
+- prompt engineering
+- prompt design
+- AI persona
+- anthropomorphism AI
+
+## Eco-context keywords
+- science policy
+- science and innovation policy
+- industrial policy
+- innovation policy
+- research evaluation
+- research assessment
+- higher education research
+- scientific workforce
+- knowledge production
+- academic publishing
+- open science
+- research integrity
+- peer review
+- scientific reproducibility
+- publication bias
+- co-authorship
+- scientific impact
+- university-industry collaboration
+- research collaboration
+- citation behavior
+- scholarly communication
+- data sharing
+- triple helix
+- regional innovation system
+- R&D investment
+- technology standard
+- patent system
